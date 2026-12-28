@@ -91,3 +91,4 @@ As the bunches pass back through the resonator grids they interact with the gap 
 
 ## Conclusion
 The mode characteristics of the reflex klystron oscillator were verified by varying the repeller (reflector) voltage and observing the resulting oscillation modes. Sustained oscillation occurs only when returning electron bunches deliver energy to the resonator gap—peaking near $n + \frac{3}{4}$ RF cycles—producing distinct power-versus-repeller-voltage curves across modes. Electronic tuning enables rapid frequency shifts through the repeller voltage accompanied by amplitude changes, while mechanical tuning adjusts the cavity geometry to shift frequency with relatively stable output power.
+
