@@ -69,11 +69,12 @@ As the bunches pass back through the resonator grids they interact with the gap 
 
 ## Observation
 
-*(Include your own table relevant to the experiment.)*
+<img width="707" height="694" alt="image" src="https://github.com/user-attachments/assets/3297b1c1-f2b3-4bb2-bc37-a9f809d58320" />
+
 
 ## Graph
+<img width="1041" height="912" alt="image" src="https://github.com/user-attachments/assets/4b741677-05f1-43d7-9d3d-8ea26addb6d3" />
 
-*(Include your own graph relevant to the experiment.)*
 
 ## Precautions
 
@@ -89,5 +90,4 @@ As the bunches pass back through the resonator grids they interact with the gap 
 10. Do not increase the repeller voltage beyond −70 V; it should stay between −70 V and 270 V.
 
 ## Conclusion
-
-*(Write your own.)*
+The mode characteristics of the reflex klystron oscillator were verified by varying the repeller (reflector) voltage and observing the resulting oscillation modes. Sustained oscillation occurs only when returning electron bunches deliver energy to the resonator gap—peaking near $n + \frac{3}{4}$ RF cycles—producing distinct power-versus-repeller-voltage curves across modes. Electronic tuning enables rapid frequency shifts through the repeller voltage accompanied by amplitude changes, while mechanical tuning adjusts the cavity geometry to shift frequency with relatively stable output power.
